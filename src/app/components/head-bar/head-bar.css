@@ -1,0 +1,26 @@
+.header{
+    padding: 20px;
+    background-color:rgb(126, 9, 48) ;
+}
+h1{
+    color:aliceblue;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.header {
+  background-color: rgb(126, 9, 48); 
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  color: white;
+}
+
+.signature {
+  font-size: 1rem;
+  font-style: italic;
+  color: #f0e6e6;
+  margin-top: 5px;
+  text-align: right;
+  padding-right: 20px;
+}
